@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/忽然.md",
+                "file": "content/2026-12-02.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "忽然"
+              "title": "2026-12-02"
             }
           }
         ]
@@ -191,7 +191,11 @@
   },
   "active": "142b8f37cdb55b7f",
   "lastOpenFiles": [
-    "content/index.md",
-    "content/忽然.md"
+    "Templates/daily.md",
+    "content/2026-12-02.md",
+    "content/忽然.md",
+    "Templates",
+    "2026-12-02.md",
+    "content/index.md"
   ]
 }
