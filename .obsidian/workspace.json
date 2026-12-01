@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/忽然.md",
+                "file": "content/Is-Your-Love-In-Vain.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "忽然"
+              "title": "Is-Your-Love-In-Vain"
             }
           }
         ]
@@ -191,10 +191,10 @@
   },
   "active": "142b8f37cdb55b7f",
   "lastOpenFiles": [
-    "content/index.md",
     "Templates/daily.md",
-    "content/Is-Your-Love-In-Vain.md",
     "content/忽然.md",
+    "content/index.md",
+    "content/Is-Your-Love-In-Vain.md",
     "Templates",
     "2026-12-02.md"
   ]
