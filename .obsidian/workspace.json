@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/song-1.md",
+                "file": "content/忽然.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "song-1"
+              "title": "忽然"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "232ddf6fbc0b1b64",
@@ -100,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "content/song-1.md",
+                "file": "content/忽然.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "content/song-1.md",
+                "file": "content/忽然.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/song-1.md",
+                "file": "content/忽然.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,6 +192,6 @@
   "active": "142b8f37cdb55b7f",
   "lastOpenFiles": [
     "content/index.md",
-    "content/song-1.md"
+    "content/忽然.md"
   ]
 }
