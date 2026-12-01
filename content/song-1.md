@@ -2,10 +2,11 @@
 title: 忽然（理智）
 tags:
   - 民谣
+key: C#
+play: C
+Capo: "1"
 ---
-Key: D
 
-1CAPO
 
 C
 
