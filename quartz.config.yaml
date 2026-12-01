@@ -1,0 +1,7 @@
+
+extends: default
+
+configuration:
+  pageTitle: 我的吉他谱
+  locale: zh-CN
+  baseUrl: fushaolei.github.io/MyGuitarLibrary
