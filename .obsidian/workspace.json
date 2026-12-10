@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/王菲 - Eyes on Me.md",
+                "file": "content/Bob Dylan - Is Your Love In Vain.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "王菲 - Eyes on Me"
+              "title": "Bob Dylan - Is Your Love In Vain"
             }
           }
         ]
@@ -191,10 +191,10 @@
   },
   "active": "142b8f37cdb55b7f",
   "lastOpenFiles": [
-    "content/Is-Your-Love-In-Vain.md",
     "content/王菲 - Eyes on Me.md",
+    "content/Bob Dylan - Is Your Love In Vain.md",
+    "content/李志 - 忽然.md",
     "Templates/daily.md",
-    "content/忽然.md",
     "content/index.md",
     "Templates",
     "2026-12-02.md"

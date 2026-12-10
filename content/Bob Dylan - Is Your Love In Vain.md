@@ -8,14 +8,8 @@ Key=D
 Play=C
 Capo=2
 
-[Intro]
-| C   |  G/B  |  Am  |  C/G  |  F  |  G  |  C  |  C    :|||
-| F   |  G      | G     | | Am  | G  |  F   | C   |  F  |
-| F   |  G      | G     |   C     | G/B   |  Am   |  C/G   |  F
- 
- 
-[Verse 1]
-       C    G/B   Am   C/G
+
+ C    G/B   Am   C/G
 Do you love me 
        F                  G
 Or are you just extending goodwill
