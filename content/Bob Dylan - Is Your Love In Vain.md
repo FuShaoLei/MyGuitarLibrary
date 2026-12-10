@@ -9,7 +9,7 @@ Play=C
 Capo=2
 
 
- C    G/B   Am   C/G
+C    G/B   Am   C/G
 Do you love me 
        F                  G
 Or are you just extending goodwill
@@ -27,8 +27,8 @@ Will I be able to count on you
 Or is your love in vain?
  
  
-[Verse 2]
-    C      G/B           Am     C/G
+
+C      G/B           Am     C/G
 Are you so fast that you cannot see 
        F         G   C
 That I must have solitude
@@ -46,8 +46,7 @@ Will you let me be myself
 Or is your love in vain?
  
  
-[Bridge]
-          F           G                 C           Am
+F           G                 C           Am
 Well I've been to the mountain and I've been in the wind
           F             G        C
 I've been in and out of happiness
@@ -57,7 +56,6 @@ I have dined with kings, I've been offered wings
 And I've never been too impressed
  
  
-[Verse 3]
 C    G/B        Am           C/G
 All right, I'll take a chance
        F       G         C
@@ -76,13 +74,12 @@ Are you willing to risk it all
 Or is your love in vain?
  
  
-[Instrumental]
 | C    | G/B  | Am   | C/G  | F    | G    | C    | C    |
 | C    | G/B  | Am   | C/G  | F    | F    | G    | G    |
  
  
-[Outro]
-        Am       G         F       C
+
+Am       G         F       C
 Can you cook and sew, make flowers grow
        F             G
 Do you understand my pain
@@ -92,5 +89,3 @@ Are you willing to risk it all
 Or is your love in vain?
  
  
-[Instrumental]
-| C    | G/B  | Am   | C/G  | F    | G    | C    | C    |
