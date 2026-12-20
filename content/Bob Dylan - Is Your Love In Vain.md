@@ -23,7 +23,7 @@ I've been burned before and I know the score
 So you won't hear me complain
 C         G/B     Am       C/G
 Will I be able to count on you
-   F       G       C    Csus4 C
+   F       G       C    C
 Or is your love in vain?
  
  
@@ -70,7 +70,7 @@ Can you cook and sew, make flowers grow
 Do you understand my pain
 C       G/B        Am      C/G
 Are you willing to risk it all
-   F       G       C    Csus4 C
+   F       G       C     C
 Or is your love in vain?
  
  
