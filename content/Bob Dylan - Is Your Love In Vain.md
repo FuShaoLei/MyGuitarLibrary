@@ -11,11 +11,11 @@ Capo=2
 
 C    G/B   Am   C/G
 Do you love me 
-       F                  G
+F      F     G.    G
 Or are you just extending goodwill
        C       G/B     Am         C/G
 Do you need me half as bad as you say 
-       F                G
+F      F     G.    G
 Or are you just feeling guilt
           Am       G          F        C
 I've been burned before and I know the score
@@ -34,11 +34,11 @@ Are you so fast that you cannot see
 That I must have solitude
      C    G/B    Am      C/G
 When I am in the darkness 
-F            G
+F      F     G.    G
 Why do you intrude
        Am      G             F       C
 Do you know my world, do you know my kind
-F           G
+F      F     G.    G
 Or must I explain
 C        G/B    Am    C/G
 Will you let me be myself
@@ -62,7 +62,7 @@ All right, I'll take a chance
 I will fall in love with you
     C   G/B          Am       C/G
 If I'm a fool you can have the night 
-        F                G
+F      F     G.    G
 You can have the morning too
         Am       G         F       C
 Can you cook and sew, make flowers grow
