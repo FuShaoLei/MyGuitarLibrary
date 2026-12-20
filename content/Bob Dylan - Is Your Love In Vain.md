@@ -42,7 +42,7 @@ F           G
 Or must I explain
 C        G/B    Am    C/G
 Will you let me be myself
-   F       G       C    Csus4 C
+   F       G       C
 Or is your love in vain?
  
  
