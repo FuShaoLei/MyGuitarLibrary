@@ -13,7 +13,7 @@ C    G/B   Am   C/G
 Do you love me 
 F      F     G.    G
 Or are you just extending goodwill
-       C       G/B     Am         C/G
+       C       G/B     Am         C/G 
 Do you need me half as bad as you say 
 F      F     G.    G
 Or are you just feeling guilt
