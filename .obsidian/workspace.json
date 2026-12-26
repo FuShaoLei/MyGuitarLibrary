@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Bob Dylan - Is Your Love In Vain.md",
+                "file": "content/王菲 - Eyes on Me.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Bob Dylan - Is Your Love In Vain"
+              "title": "王菲 - Eyes on Me"
             }
           }
         ]
@@ -33,12 +36,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Bob Dylan - Is Your Love In Vain.md",
+                "file": "content/王菲 - Eyes on Me.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Bob Dylan - Is Your Love In Vain"
+              "title": "王菲 - Eyes on Me"
             }
           }
         ]
@@ -209,7 +215,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5b54a4501d3d5603",
+  "active": "142b8f37cdb55b7f",
   "lastOpenFiles": [
     "content/Bob Dylan - Is Your Love In Vain.md",
     "content/王菲 - Eyes on Me.md",
