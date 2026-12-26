@@ -37,13 +37,15 @@ i kind of like it your way how you shyly place your eyes on me
 Bb Am F C
 oh, did you ever know that i had mine on you
 
-F 
+C7
+
+F  F
 darling so there you are 
-C
-with the look on your face
+C C
+with that look on your face
 Bb G 
 as if you're never heard 
-C 
+C C7
 as if you're never down
 F 
 shall i'll be the one for you
