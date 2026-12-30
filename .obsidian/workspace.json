@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/daily.md",
+                "file": "content/汪峰 - 回忆之前 忘记之后.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "daily"
+              "title": "汪峰 - 回忆之前 忘记之后"
             }
           }
         ]
@@ -194,12 +194,12 @@
   },
   "active": "142b8f37cdb55b7f",
   "lastOpenFiles": [
-    "content/2026-12-30.md",
+    "Templates/daily.md",
+    "content/汪峰 - 回忆之前 忘记之后.md",
     "content/未命名.md",
     "content/李志 - 忽然.md",
     "content/王菲 - Eyes on Me.md",
     "content/Bob Dylan - Is Your Love In Vain.md",
-    "Templates/daily.md",
     "content/index.md",
     "Templates",
     "2026-12-02.md"
