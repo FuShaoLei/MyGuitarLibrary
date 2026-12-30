@@ -4,6 +4,7 @@ tags:
   - 音乐
 ---
 Tuning=Standard
-Key=?
+原Key=?
+选Key=?
 Play=?
 Capo=?

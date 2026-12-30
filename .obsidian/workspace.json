@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/王菲 - Eyes on Me.md",
+                "file": "Templates/daily.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,30 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "王菲 - Eyes on Me"
-            }
-          }
-        ]
-      },
-      {
-        "id": "badf8e9ea6d6c5a0",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "5b54a4501d3d5603",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/王菲 - Eyes on Me.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "王菲 - Eyes on Me"
+              "title": "daily"
             }
           }
         ]
@@ -217,9 +194,11 @@
   },
   "active": "142b8f37cdb55b7f",
   "lastOpenFiles": [
-    "content/Bob Dylan - Is Your Love In Vain.md",
-    "content/王菲 - Eyes on Me.md",
+    "content/2026-12-30.md",
+    "content/未命名.md",
     "content/李志 - 忽然.md",
+    "content/王菲 - Eyes on Me.md",
+    "content/Bob Dylan - Is Your Love In Vain.md",
     "Templates/daily.md",
     "content/index.md",
     "Templates",
