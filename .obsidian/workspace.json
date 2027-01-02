@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/汪峰 - 回忆之前 忘记之后.md",
+                "file": "content/李志 - 忽然.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "汪峰 - 回忆之前 忘记之后"
+              "title": "李志 - 忽然"
             }
           }
         ]
@@ -86,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "232ddf6fbc0b1b64",
@@ -195,13 +194,13 @@
   },
   "active": "142b8f37cdb55b7f",
   "lastOpenFiles": [
-    "Templates/daily.md",
-    "content/汪峰 - 回忆之前 忘记之后.md",
-    "content/未命名.md",
-    "content/李志 - 忽然.md",
+    "content/index.md",
     "content/王菲 - Eyes on Me.md",
     "content/Bob Dylan - Is Your Love In Vain.md",
-    "content/index.md",
+    "content/汪峰 - 回忆之前 忘记之后.md",
+    "Templates/daily.md",
+    "content/未命名.md",
+    "content/李志 - 忽然.md",
     "Templates",
     "2026-12-02.md"
   ]
